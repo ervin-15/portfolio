@@ -1,0 +1,11 @@
+﻿<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#020617"/>
+  <circle cx="210" cy="110" r="220" fill="#1D4ED8" fill-opacity="0.25"/>
+  <circle cx="1010" cy="120" r="260" fill="#4F46E5" fill-opacity="0.2"/>
+  <circle cx="930" cy="540" r="240" fill="#0EA5E9" fill-opacity="0.16"/>
+  <rect x="80" y="90" width="1040" height="450" rx="36" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <text x="130" y="220" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="68" font-weight="700">John Ervin Javier</text>
+  <text x="130" y="290" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="32" font-weight="600">ERP Developer | Automation Engineer | Full Stack Web Developer</text>
+  <text x="130" y="368" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="26">Business software, workflow automation, and modern web applications.</text>
+  <text x="130" y="442" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="22">Clean systems. Clear processes. Better operations.</text>
+</svg>
