@@ -1,4 +1,4 @@
-﻿import {
+import {
   Award,
   BadgeInfo,
   BarChart3,
@@ -38,91 +38,69 @@ export const navigation = [
 
 export const heroTitles = [
   "Computer Programmer",
-  "ERP Developer",
-  "Automation Engineer",
-  "Full Stack Web Developer"
+  "ERPNext / Frappe Developer",
+  "Freelance Web Developer",
+  "IT Intern"
 ];
 
 export const highlights = [
-  { label: "Core specialties", value: 7, suffix: "+" },
-  { label: "Service offerings", value: 11, suffix: "+" },
-  { label: "Showcase projects", value: 6, suffix: "+" }
+  { label: "Professional roles", value: 3, suffix: "" },
+  { label: "Certifications", value: 4, suffix: "" },
+  { label: "Core focus areas", value: 4, suffix: "" }
 ];
 
 export const aboutBullets = [
-  "ERP Development",
-  "Frappe Framework",
+  "Python",
+  "PHP",
+  "JavaScript",
   "ERPNext",
-  "Full Stack Web Development",
+  "Frappe Framework",
+  "Laravel",
+  "Vue.js 3",
+  "Tailwind CSS",
+  "MySQL",
+  "MariaDB",
+  "REST APIs",
   "Workflow Automation",
-  "n8n",
-  "REST API Integration",
-  "Database Design",
-  "Business Process Automation",
-  "UI/UX Design",
-  "Graphic Design"
+  "RBAC",
+  "Report & Print Formats",
+  "UI/UX Design"
 ];
 
 export const experienceEntries = [
   {
     role: "Computer Programmer",
-    company: "Current Company",
-    period: "Present",
-    type: "Current Position",
+    company: "Current employer not listed",
+    period: "Feb 2025 - Present",
+    type: "Professional Experience",
     icon: BriefcaseBusiness,
     responsibilities: [
-      "Develop and maintain ERP systems using Frappe Framework.",
-      "Customize ERPNext modules and extend business workflows.",
-      "Build custom web applications and REST APIs.",
-      "Automate workflows using n8n and integrate third-party services.",
-      "Design reports, dashboards, and production-ready database structures.",
-      "Collaborate with cross-functional teams to support business operations."
+      "Built custom ERPNext/Frappe modules, workflow automation, REST APIs, reports, dashboards, and permission management to streamline business processes.",
+      "Optimized application performance, resolved production issues, and collaborated with end users to continuously improve system functionality."
     ]
   },
   {
-    role: "Intern",
+    role: "Freelance Web Developer",
+    company: "Independent / Client work",
+    period: "Oct 2024 - Jan 2025",
+    type: "Professional Experience",
+    icon: Globe2,
+    responsibilities: [
+      "Developed a web-based appointment system and queue management system using Laravel API and Vue.js.",
+      "Implemented role-based authentication, QR code generation, and responsive user interfaces.",
+      "Collaborated with clients to gather requirements and deliver customized software solutions."
+    ]
+  },
+  {
+    role: "IT Intern",
     company: "Cavite State University - Indang, Cavite",
     period: "Mar 2024 - Jun 2024",
     type: "Internship",
     icon: NotebookText,
     responsibilities: [
-      "Focused on front-end development, designing and implementing web applications.",
-      "Contributed to the development of a management information system for the university's health services, transforming physical forms into digital formats to enhance data accessibility and efficiency.",
-      "Resolved technical issues through basic computer troubleshooting to ensure optimal system performance."
-    ]
-  },
-  {
-    role: "Enhanced Management Information System for Infirmary",
-    company: "Cavite State University - Indang, Cavite",
-    period: "Sep 2023 - Feb 2024",
-    type: "Project",
-    icon: LayoutDashboard,
-    responsibilities: [
-      "Served as the front-end developer, utilizing HTML, JavaScript, and Tailwind CSS to design the user interface, medical reports, and forms.",
-      "Digitalized patient record management to facilitate easy retrieval, appointment scheduling, and generation of medical reports."
-    ]
-  },
-  {
-    role: "RFID Book Borrowing and Returning System",
-    company: "Cavite State University",
-    period: "Academic Project",
-    type: "Project",
-    icon: Globe2,
-    responsibilities: [
-      "Completed coursework on RFID book borrowing and returning for Cavite State University.",
-      "Designed the user interface and experience for a web-based system, utilizing REST API to streamline the borrowing and returning process at the university library.",
-      "Improved efficiency, enhanced record-keeping, and enabled better tracking of borrowing transactions."
-    ]
-  },
-  {
-    role: "Inventory Management System for Science Laboratory",
-    company: "Amadeo National High School",
-    period: "Research Project",
-    type: "Project",
-    icon: Package,
-    responsibilities: [
-      "Developed an inventory management system for the science laboratory.",
-      "Supported structured tracking for laboratory resources and records."
+      "Developed and enhanced core university systems, including the Student Portal, Document Tracking System (DTS v2), and Payment System, supporting academic and administrative operations.",
+      "Assisted in developing a Management Information System by digitalizing patient records.",
+      "Developed responsive user interfaces and provided technical troubleshooting."
     ]
   }
 ];
@@ -131,17 +109,17 @@ export const skills = [
   {
     category: "Programming",
     icon: Code2,
-    items: ["Python", "JavaScript", "TypeScript", "HTML", "CSS"]
+    items: ["Python", "PHP", "JavaScript (ES6+)", "SQL", "HTML5", "CSS3"]
   },
   {
     category: "Frameworks",
     icon: Blocks,
-    items: ["Frappe Framework", "ERPNext", "Laravel", "Vue.js", "Tailwind CSS"]
+    items: ["ERPNext", "Frappe Framework", "Laravel", "Laravel Livewire", "Vue.js 3", "Tailwind CSS", "Bootstrap"]
   },
   {
     category: "Automation",
     icon: Workflow,
-    items: ["n8n", "REST API", "Webhooks", "JSON"]
+    items: ["n8n", "REST APIs", "Webhooks", "Workflow Automation"]
   },
   {
     category: "Database",
@@ -151,65 +129,58 @@ export const skills = [
   {
     category: "Tools",
     icon: BadgeInfo,
-    items: ["Git", "VS Code", "Postman", "Linux"]
+    items: ["Git", "GitHub", "Docker", "Linux", "WSL2", "VS Code", "Figma"]
   },
   {
     category: "Design",
     icon: Palette,
-    items: ["Photoshop", "Canva", "Figma", "Premiere Pro"]
+    items: ["UI/UX Design", "Graphic Design", "Report Design", "Presentation Design"]
   }
 ];
 
 export const projects = [
   {
-    title: "ERP Customization",
+    title: "ERPNext / Frappe Modules",
     description:
-      "Business management modules built with Frappe Framework for streamlined operations and tailored workflows.",
-    technologies: ["Frappe", "ERPNext", "Python", "MariaDB"],
+      "Custom ERP modules, dashboards, reports, permission rules, and workflow automations for business operations.",
+    technologies: ["ERPNext", "Frappe", "Python", "MariaDB"],
     accent: "from-sky-500/30 via-indigo-500/20 to-slate-900",
     icon: LayoutDashboard
   },
   {
     title: "Workflow Automation",
-    description: "Automated approval workflows using n8n to reduce manual steps and keep teams moving faster.",
-    technologies: ["n8n", "Webhooks", "REST API", "JSON"],
+    description: "Automation flows built with n8n, REST APIs, and webhooks to reduce repetitive manual work.",
+    technologies: ["n8n", "REST APIs", "Webhooks", "Workflow Automation"],
     accent: "from-cyan-500/30 via-blue-500/20 to-slate-900",
     icon: Workflow
   },
   {
-    title: "Inventory Management System",
-    description: "A responsive inventory platform for tracking stock movement, approvals, and reporting.",
-    technologies: ["TypeScript", "Next.js", "Database Design"],
+    title: "Student Portal and DTS v2",
+    description: "University systems enhanced to support academic operations, document tracking, and payments.",
+    technologies: ["System Enhancement", "UI Development", "Database Design"],
     accent: "from-blue-500/30 via-slate-800/20 to-slate-900",
     icon: Package
   },
   {
-    title: "Management Information System",
-    description: "Digital transformation of manual processes into an organized information system with clean interfaces.",
-    technologies: ["Laravel", "Vue.js", "MySQL"],
+    title: "Appointment and Queue System",
+    description: "A Laravel API and Vue.js application with role-based access, QR code generation, and responsive views.",
+    technologies: ["Laravel API", "Vue.js", "RBAC"],
     accent: "from-indigo-500/30 via-sky-500/20 to-slate-900",
     icon: MessageSquareCode
   },
   {
-    title: "RFID Library System",
-    description: "Library workflow support for borrow, return, and tracking experiences powered by structured records.",
-    technologies: ["RFID", "Web App", "API Integration"],
+    title: "Management Information System",
+    description: "A digital patient-record workflow designed to improve retrieval, scheduling, and reporting.",
+    technologies: ["HTML", "JavaScript", "Tailwind CSS"],
     accent: "from-sky-400/30 via-indigo-500/20 to-slate-900",
     icon: Globe2
   },
   {
-    title: "Health Information System",
-    description: "Information system concepts designed to support structured, secure, and efficient clinic operations.",
-    technologies: ["System Design", "Security", "Database Design"],
+    title: "REST API and RBAC Toolkit",
+    description: "Reusable integration patterns for authentication, authorization, and data exchange across systems.",
+    technologies: ["REST APIs", "Webhooks", "Authentication", "RBAC"],
     accent: "from-blue-500/30 via-cyan-500/20 to-slate-900",
     icon: ShieldCheck
-  },
-  {
-    title: "Business Dashboard",
-    description: "Executive-style dashboards with visual KPIs, summaries, and decision-friendly layouts.",
-    technologies: ["Charts", "Analytics", "UI/UX"],
-    accent: "from-indigo-500/30 via-blue-500/20 to-slate-900",
-    icon: BarChart3
   }
 ];
 
@@ -225,19 +196,36 @@ export const designCategories = [
 
 export const services = [
   { title: "ERP Development", icon: Cpu },
-  { title: "Frappe Development", icon: Blocks },
-  { title: "ERPNext Customization", icon: LayoutDashboard },
+  { title: "Frappe / ERPNext Customization", icon: Blocks },
   { title: "Full Stack Web Development", icon: Globe2 },
   { title: "Workflow Automation using n8n", icon: Bot },
   { title: "API Integration", icon: MessageSquareCode },
   { title: "Business System Development", icon: BriefcaseBusiness },
   { title: "Dashboard Development", icon: BarChart3 },
+  { title: "Report & Print Format Development", icon: Presentation },
   { title: "Database Design", icon: FileSpreadsheet },
+  { title: "UI/UX Design", icon: Palette },
+  { title: "Technical Troubleshooting", icon: BadgeInfo },
   { title: "Graphic Design", icon: Palette },
   { title: "Technical Consultation", icon: Users2 }
 ];
 
 export const certifications = [
+  {
+    issuer: "IBM SkillsBuild",
+    title: "Artificial Intelligence Fundamentals",
+    icon: Award
+  },
+  {
+    issuer: "Cisco Networking Academy",
+    title: "Data Analytics Essentials",
+    icon: ShieldCheck
+  },
+  {
+    issuer: "DSA",
+    title: "Querying Fundamentals with MySQL Essentials for Beginners",
+    icon: FileSpreadsheet
+  },
   {
     issuer: "Cisco Networking Academy",
     title: "Introduction to Cybersecurity",
@@ -248,20 +236,20 @@ export const certifications = [
 export const contactLinks = [
   {
     label: "Email",
-    href: "mailto:johnervinjavier@example.com",
-    value: "johnervinjavier@example.com",
+    href: "mailto:johnervin15javier@gmail.com",
+    value: "johnervin15javier@gmail.com",
     icon: Mail
   },
   {
     label: "Phone",
-    href: "tel:+639171234567",
-    value: "+63 917 123 4567",
+    href: "tel:+639087859985",
+    value: "+63 908 785 9985",
     icon: Smartphone
   },
   {
     label: "Location",
-    href: "https://maps.google.com/?q=Cavite%20Philippines",
-    value: "Cavite, Philippines",
+    href: "https://maps.google.com/?q=Amadeo%2C%20Cavite%2C%20Philippines",
+    value: "Amadeo, Cavite, Philippines",
     icon: MapPin
   },
   {

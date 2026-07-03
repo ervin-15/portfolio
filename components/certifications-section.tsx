@@ -11,7 +11,7 @@ export function CertificationsSection() {
           <SectionHeading
             eyebrow="Certifications"
             title="Credentials that support a security-aware, system-focused approach."
-            description="This section is intentionally concise and leaves room for future certifications as the portfolio grows."
+            description="Selected certifications that reinforce data handling, security, and problem-solving across software work."
           />
         </ScrollReveal>
 

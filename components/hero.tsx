@@ -33,14 +33,14 @@ export function Hero() {
           >
             <p className="text-sm font-semibold uppercase tracking-[0.32em] text-sky-300">John Ervin Javier</p>
             <h1 className="text-balance max-w-4xl text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-7xl">
-              Building business software that makes work faster, clearer, and easier.
+              Building software that keeps business work organized, fast, and usable.
             </h1>
             <div className="max-w-2xl text-lg font-medium text-slate-200 sm:text-xl">
               <TypingText words={heroTitles} />
             </div>
             <p className="max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-              I build business software, ERP systems, workflow automations, and modern web applications that help
-              organizations improve efficiency and automate repetitive processes.
+              I build ERP systems, business applications, and automation workflows that help teams reduce manual work
+              and keep information flowing cleanly across the organization.
             </p>
           </motion.div>
 
@@ -94,7 +94,7 @@ export function Hero() {
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-sky-500/15 to-indigo-500/10 p-5">
                   <p className="text-sm text-slate-300">Primary stack</p>
-                  <p className="mt-2 text-xl font-semibold text-white">Frappe, Next.js, n8n</p>
+                  <p className="mt-2 text-xl font-semibold text-white">ERPNext, Laravel, Vue.js</p>
                 </div>
                 <div className="rounded-3xl border border-white/10 bg-white/5 p-5">
                   <p className="text-sm text-slate-300">Focus areas</p>
@@ -111,10 +111,10 @@ export function Hero() {
                 </div>
                 <div className="mt-5 space-y-3">
                   {[
-                    "Builds scalable internal tools and business dashboards",
-                    "Creates clean interfaces with practical UX decisions",
+                    "Builds ERP and business systems around real workflows",
+                    "Creates responsive interfaces with practical UX decisions",
                     "Keeps integrations maintainable and production-ready"
-                  ].map((item, index) => (
+                  ].map((item) => (
                     <div key={item} className="flex items-start gap-3">
                       <span className="mt-1 h-2 w-2 rounded-full bg-sky-300" />
                       <p className="text-sm leading-6 text-slate-300">{item}</p>
@@ -127,7 +127,7 @@ export function Hero() {
 
           <div className="absolute -bottom-6 -left-6 hidden animate-float-slow rounded-3xl border border-white/10 bg-white/5 px-5 py-4 backdrop-blur-xl sm:block">
             <p className="text-xs uppercase tracking-[0.28em] text-sky-300">Focus</p>
-            <p className="mt-1 text-sm font-medium text-white">ERP + automation + design</p>
+            <p className="mt-1 text-sm font-medium text-white">ERP + automation + web apps</p>
           </div>
         </motion.div>
       </div>

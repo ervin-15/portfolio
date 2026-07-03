@@ -10,8 +10,8 @@ export function ExperienceSection() {
         <ScrollReveal>
           <SectionHeading
             eyebrow="Experience"
-            title="A timeline of internships, academic projects, and production work."
-            description="From university systems and research projects to ERP and automation work in production environments, the focus has stayed on reliable delivery, clear user experiences, and practical support for business users."
+            title="A timeline of professional roles, internships, and system work."
+            description="From ERP customization and freelance application work to university systems and internship projects, the focus has stayed on reliable delivery, clear user experiences, and practical support for users."
           />
         </ScrollReveal>
 

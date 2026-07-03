@@ -10,7 +10,8 @@ export function SiteFooter() {
           <div>
             <p className="text-lg font-semibold text-white">John Ervin Javier</p>
             <p className="mt-2 max-w-xl text-sm leading-7 text-slate-400">
-              Computer programmer focused on ERP development, automation, web applications, and graphic design.
+              Computer programmer focused on ERP systems, workflow automation, full-stack web applications, and
+              practical UI/UX.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">

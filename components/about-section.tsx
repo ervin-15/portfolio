@@ -11,7 +11,7 @@ export function AboutSection() {
           <SectionHeading
             eyebrow="About Me"
             title="A practical builder for business software and digital design."
-            description="I graduated with a Bachelor of Science in Information Technology from Cavite State University and have built my career around solving real business problems with software, automation, and thoughtful interfaces."
+            description="I earned a Bachelor of Science in Information Technology from Cavite State University and have built my work around ERP systems, automation, web applications, and clean interfaces."
           />
         </ScrollReveal>
 
@@ -19,9 +19,9 @@ export function AboutSection() {
           <ScrollReveal>
             <Card className="h-full">
               <p className="text-base leading-8 text-slate-300">
-                I work across ERP Development, Frappe Framework, ERPNext customization, full stack web development,
-                workflow automation, REST API integration, database design, business process automation, UI/UX design,
-                and graphic design.
+                I work across ERPNext and Frappe customization, Laravel and Vue.js applications, workflow automation,
+                REST API integration, database design, report and print format development, UI/UX design, and graphic
+                design.
               </p>
               <p className="mt-5 text-base leading-8 text-slate-300">
                 My approach is grounded in practical outcomes: reducing manual work, improving visibility, and

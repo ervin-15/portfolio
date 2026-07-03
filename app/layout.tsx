@@ -1,4 +1,4 @@
-﻿import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter, Space_Grotesk } from "next/font/google";
 import type { Metadata } from "next";
 import "./globals.css";
 import { Providers } from "@/components/providers";
@@ -15,23 +15,25 @@ export const metadata: Metadata = {
     template: "%s | John Ervin Javier"
   },
   description:
-    "Portfolio of John Ervin Javier, a computer programmer focused on ERP development, automation, web applications, and graphic design.",
+    "Portfolio of John Ervin Javier, a computer programmer focused on ERPNext, Frappe Framework, automation, and full-stack web development.",
   applicationName: "John Ervin Javier Portfolio",
   keywords: [
     "John Ervin Javier",
     "Portfolio",
-    "ERP Developer",
-    "Frappe Framework",
+    "Computer Programmer",
     "ERPNext",
-    "Full Stack Web Developer",
+    "Frappe Framework",
+    "Laravel",
+    "Vue.js",
     "n8n",
-    "Graphic Design"
+    "MySQL",
+    "MariaDB"
   ],
   authors: [{ name: "John Ervin Javier" }],
   openGraph: {
     title: "John Ervin Javier | Portfolio",
     description:
-      "Modern portfolio for ERP development, workflow automation, full stack web applications, and graphic design.",
+      "Modern portfolio for ERP customization, workflow automation, full-stack web applications, and business systems.",
     url: "/",
     siteName: "John Ervin Javier Portfolio",
     images: [
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "John Ervin Javier | Portfolio",
     description:
-      "Modern portfolio for ERP development, workflow automation, full stack web applications, and graphic design.",
+      "Modern portfolio for ERP customization, workflow automation, full-stack web applications, and business systems.",
     images: ["/og-image.svg"]
   },
   icons: {

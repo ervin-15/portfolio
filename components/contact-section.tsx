@@ -23,7 +23,7 @@ export function ContactSection() {
     const subject = encodeURIComponent(subjectValue || `Portfolio inquiry from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
     setStatus("sending");
-    window.location.href = `mailto:johnervinjavier@example.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:johnervin15javier@gmail.com?subject=${subject}&body=${body}`;
     setStatus("sent");
   }
 
@@ -90,7 +90,7 @@ export function ContactSection() {
                     <Send className="h-4 w-4" />
                     {status === "sending" ? "Opening mail app..." : "Send Message"}
                   </Button>
-                  <Button href="mailto:johnervinjavier@example.com" variant="outline" className="w-full sm:w-auto">
+                  <Button href="mailto:johnervin15javier@gmail.com" variant="outline" className="w-full sm:w-auto">
                     <ArrowRight className="h-4 w-4" />
                     Email directly
                   </Button>
